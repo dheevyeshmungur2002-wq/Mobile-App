@@ -1,0 +1,35 @@
+{
+  "name": "CampusFix – Smart Campus Complaints",
+  "short_name": "CampusFix",
+  "description": "Report campus issues with photos and track them to resolution.",
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2f7",
+  "theme_color": "#4f46e5",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/images/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/campus-hero.jpg",
+      "sizes": "1200x627",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Report an issue",
+      "short_name": "Report",
+      "url": "/?action=report",
+      "icons": [{ "src": "/images/app-icon.png", "sizes": "512x512" }]
+    }
+  ]
+}
